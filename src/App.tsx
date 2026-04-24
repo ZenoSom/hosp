@@ -340,6 +340,7 @@ export default function App() {
         return [...prevApps, newAppointment];
       });
     }
+  };
 
   const deletePatient = (patientId: string) => {
     setPatients(prev => prev.filter(p => p.id !== patientId));
